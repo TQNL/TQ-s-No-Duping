@@ -3,3 +3,5 @@ carpets
 tnt
 gravity blocks
 tripwire hooks
+
+string got removed
