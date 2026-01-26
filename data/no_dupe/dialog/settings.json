@@ -5,22 +5,22 @@
     {
       "type": "minecraft:boolean",
       "key": "rails",
-      "label": "Enable Rail Duping"
+      "label": "Enable Rail Duping             "
     },
     {
       "type": "minecraft:boolean",
       "key": "carpets",
-      "label": "Enable Carpet Duping"
+      "label": "Enable Carpet Duping         "
     },
     {
       "type": "minecraft:boolean",
       "key": "tnt",
-      "label": "Enable TNT Duping"
+      "label": "Enable TNT Duping             "
     },
     {
       "type": "minecraft:boolean",
       "key": "gravity_blocks",
-      "label": "Enable Gravity Block Duping"
+      "label": "Enable Gravity Block Duping "
     },
     {
       "type": "minecraft:boolean",
