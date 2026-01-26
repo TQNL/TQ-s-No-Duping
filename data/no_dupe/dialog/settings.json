@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Duplication Settings",
+  "inputs": [
+    {
+      "type": "minecraft:boolean",
+      "key": "rails",
+      "label": "Enable Rail Duping"
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "carpets",
+      "label": "Enable Carpet Duping"
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "tnt",
+      "label": "Enable TNT Duping"
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "gravity_blocks",
+      "label": "Enable Gravity Block Duping"
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "tripwire_hook",
+      "label": "Enable Tripwire Hook Duping"
+    }
+  ],
+  "exit_action": {
+    "label": "Cancel"
+  },
+  "actions": [
+    {
+      "label": "Confirm",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function no_dupe:dialog_settings {rails:$(rails),carpets:$(carpets),tnt:$(tnt),gravity_blocks:$(gravity_blocks),tripwire_hook:$(tripwire_hook)}"
+      }
+    },
+    {
+      "label": "See Current Settings",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function no_dupe:tell_settings"
+      }
+    }
+  ]
+}

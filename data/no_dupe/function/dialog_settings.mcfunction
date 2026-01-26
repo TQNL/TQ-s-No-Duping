@@ -1,0 +1,5 @@
+$data modify storage tqs_no_duping:dupe_settings rails set value bool($(rails))
+$data modify storage tqs_no_duping:dupe_settings carpets set value bool($(carpets))
+$data modify storage tqs_no_duping:dupe_settings tnt set value bool($(tnt))
+$data modify storage tqs_no_duping:dupe_settings gravity_blocks set value bool($(gravity_blocks))
+$data modify storage tqs_no_duping:dupe_settings tripwire_hook set value bool($(tripwire_hook))
